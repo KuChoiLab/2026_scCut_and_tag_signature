@@ -33,21 +33,19 @@ Full instructions, including the sample sheet format: `scripts/peak_count_matrix
 
 | Folder | What it is |
 |---|---|
-| `scripts/pilot/` | One-off pilot: lineage (Mono/B/NK/T) H3K4me3 region sets from a 13-sample count matrix. Not a pipeline stage. |
 | `scripts/marker_regions/` | In progress: conda environment only, no code yet. |
 
 ## Status (2026-12-19)
 
 - **Stages 1 and 2** are done and were run by the Ryu lab.
-- **Pilot** (13 samples, one per cell type, no replicates): lineage region sets
-  made with `scripts/pilot/` and sent to the Ryu lab on 2026-11-24.
 - **Main study design**: ENCODE Mint-ChIP PBMC H3K4me3, 52 ChIP samples with
   matched inputs, 6 donors x 9 cell types, donor-paired (CD14 monocyte and
   IgD-negative memory B have 5 donors; the others have 6). The NK group is ENCODE
   "immature natural killer cell", not mature NK. The sample list went to the
   Ryu lab on 2026-11-26.
 - **Count matrices received from the Ryu lab on 2026-12-14**
-  (`PBMC_H3K4me3_Final_results_20261214_144324.zip`, kept outside this repository).
+  (`PBMC_H3K4me3_Final_results_20261214_144324.zip`, kept outside this repository;
+  get it from Seo in Prof. Ryu's lab).
   All 52 samples passed; fragment FRiP 62-94% (median 82%). It contains:
   - raw read count matrices for union regions (474,848) and consensus regions
     (169,462; supported by >= 2 samples), DiffBind 3.16.0, no normalization or
